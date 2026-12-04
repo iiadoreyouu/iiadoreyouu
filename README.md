@@ -21,9 +21,3 @@
 
   </tr>
 </table>
-
-
-
-
-
- <img align="center" width="200" src="https://files.catbox.moe/kt6ck0.webp"> 
