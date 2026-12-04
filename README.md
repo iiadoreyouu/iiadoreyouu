@@ -16,7 +16,7 @@
 
 ㅤㅤㅤ<img src="https://autism.crd.co/assets/images/gallery04/a04fadc5.jpg?v=d6547f5c">⠀<img src="https://autism.crd.co/assets/images/gallery04/620a3793.jpg?v=d6547f5c">⠀ ꒰ㅤ꯱ׁׅ֒he⠀ ／ ⠀hׁׅ֮Iꩇ
 
-<a href="https://rentry.co/ectodork"><img width="160" src="https://files.catbox.moe/thj9e2.webp"> </a> <a href="https://embodiment-of-tom.atabook.org/"><img width="160" src="https://files.catbox.moe/aht44u.webp"> </a>
+<a href="https://rentry.co/ectodork"><img width="130" src="https://files.catbox.moe/thj9e2.webp"> </a> <a href="https://embodiment-of-tom.atabook.org/"><img width="130" src="https://files.catbox.moe/aht44u.webp"> </a>
  
 
   </tr>
