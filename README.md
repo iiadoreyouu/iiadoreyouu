@@ -3,7 +3,7 @@
 <img align="left" width="400" src="https://files.catbox.moe/h11syq.webp">
                
 
-<img width="300" src="https://64.media.tumblr.com/539601cef010ac71208a253f51ea8f59/4c12800c0da4185d-6c/s400x600/3c10067d036f95fe2d89e6c3fb0c4e6485de0439.pnj">
+  <img width="330" src="https://64.media.tumblr.com/568d2d5c1ccfe013274802d3cba985de/78e0441c054a55c7-b4/s500x750/238e1f8f75de41d18771e346867392cbdaceacf5.gifv">
 <table>
   <tr>
     <td> αᑯⱺ𝗋α ⱺυ 𝗃αᑯ𝖾⠀⠀ <img width="40" src="https://64.media.tumblr.com/2664b14e8252210fe6865c35c01371b4/e094189f673d85ee-c5/s75x75_c1/6c5746c952f2141ffc646814744715abd50c6ba0.gifv">
