@@ -11,12 +11,14 @@
    ㅤ  
    𝖼υᑯ𝖼ⱺꭑ𝖿ㅤㅤ
       
-  ㅤ  ㅤ  ㅤ <img src="https://64.media.tumblr.com/86af23d0497b161f785c3bcef82679f9/b6cb0003c6389fdc-67/s75x75_c1/507cd4e8bc1a20129639959db48f60cba11335b1.gifv">ㅤㅤㅤIꪀׁׅtׁ  ㅤ  <img width="50" src="https://64.media.tumblr.com/888acdaf44a8a3c34a57ec55c5377d3d/e094189f673d85ee-79/s75x75_c1/e096b826093e6171644c459f4192073ba47c8a62.gifv">
+  ㅤ  ㅤ  ㅤ <img width="90" src="https://64.media.tumblr.com/a47d8c7e8d21165e6c7756e5ed3ffe74/02ee04da511997c2-85/s250x400/59c6c11a59812976081af49b77d1e2f0f7793be6.gifv">ㅤㅤㅤIꪀׁׅtׁ  ㅤ  <img width="50" src="https://64.media.tumblr.com/888acdaf44a8a3c34a57ec55c5377d3d/e094189f673d85ee-79/s75x75_c1/e096b826093e6171644c459f4192073ba47c8a62.gifv">
 
 
-ㅤㅤㅤ<img src="https://autism.crd.co/assets/images/gallery04/a04fadc5.jpg?v=d6547f5c">⠀<img src="https://autism.crd.co/assets/images/gallery04/620a3793.jpg?v=d6547f5c">⠀ ꒰ㅤ꯱ׁׅ֒he⠀ ／ ⠀hׁׅ֮Im
+ㅤㅤㅤ<img src="https://autism.crd.co/assets/images/gallery04/a04fadc5.jpg?v=d6547f5c">⠀<img src="https://autism.crd.co/assets/images/gallery04/620a3793.jpg?v=d6547f5c">⠀ <img src="https://64.media.tumblr.com/c915e7481108f6819146cc8b5443271c/b8c134098d2ab9e2-1d/s75x75_c1/87608937cd7f9240fe9557c68d4dc0cb6a484ad6.gifv">ㅤ꯱ׁׅ֒he⠀ ／ ⠀hׁׅ֮Im
 
-ㅤ<a href="https://rentry.co/ectodork"><img width="130" src="https://files.catbox.moe/n2utr3.webp"> </a> <a href="https://ectodorkk.atabook.org/"><img width="130" src="https://files.catbox.moe/59ow3s.webp"> </a>
+ㅤㅤㅤㅤ<a href="https://rentry.co/ectodork"><img width="90" src="https://files.catbox.moe/n2utr3.webp"> </a> <a href="https://ectodorkk.atabook.org/"><img width="90" src="https://files.catbox.moe/59ow3s.webp"> </a>  
+ㅤ
+ㅤㅤㅤ<a href="https://rentry.co/ectodork"><img width="90" src="https://files.catbox.moe/zmk9cc.webp"> </a> <a href="https://ectodorkk.atabook.org/"><img width="90" src="https://files.catbox.moe/jibh7j.webp"> </a>
  
 
   </tr>
