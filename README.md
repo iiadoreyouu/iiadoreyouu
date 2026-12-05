@@ -18,7 +18,7 @@
 
 ㅤㅤㅤㅤ<a href="https://rentry.co/ectodork"><img width="90" src="https://files.catbox.moe/n2utr3.webp"> </a> <a href="https://ectodorkk.atabook.org/"><img width="90" src="https://files.catbox.moe/59ow3s.webp"> </a>  
 ㅤ
-ㅤㅤㅤ<a href="https://rentry.co/ectodork"><img width="90" src="https://files.catbox.moe/zmk9cc.webp"> </a> <a href="https://ectodorkk.atabook.org/"><img width="90" src="https://files.catbox.moe/jibh7j.webp"> </a>
+ㅤㅤㅤ<a href="https://ectodork.straw.page/"><img width="90" src="https://files.catbox.moe/zmk9cc.webp"> </a> <a href="https://pronouns.cc/@ectodork"><img width="90" src="https://files.catbox.moe/jibh7j.webp"> </a>
  
 
   </tr>
