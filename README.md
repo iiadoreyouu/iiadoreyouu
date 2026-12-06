@@ -19,7 +19,12 @@
 ㅤㅤㅤㅤ<a href="https://rentry.co/ectodork"><img width="90" src="https://files.catbox.moe/n2utr3.webp"> </a> <a href="https://ectodorkk.atabook.org/"><img width="90" src="https://files.catbox.moe/59ow3s.webp"> </a>  
 ㅤ
 ㅤㅤㅤ<a href="https://ectodork.straw.page/"><img width="90" src="https://files.catbox.moe/zmk9cc.webp"> </a> <a href="https://pronouns.cc/@ectodork"><img width="90" src="https://files.catbox.moe/jibh7j.webp"> </a>
+
  
 
   </tr>
 </table>
+
+  <img width="330" src="https://64.media.tumblr.com/568d2d5c1ccfe013274802d3cba985de/78e0441c054a55c7-b4/s500x750/238e1f8f75de41d18771e346867392cbdaceacf5.gifv">
+
+ "i'm just the timey-wimey messenger here."
