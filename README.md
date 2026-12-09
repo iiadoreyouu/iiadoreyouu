@@ -1,10 +1,10 @@
 
 
-<img align="left" width="440" src="https://files.catbox.moe/h11syq.webp">
+<img align="left" width="440" src="https://64.media.tumblr.com/726fc2cca7f05ef3fe31c925eb48390c/9d40f3134a810e02-da/s400x600/0c76a02bb10fef4942243e0c5d58564f087c9b47.pnj">
                
 
-  <img width="330" src="https://64.media.tumblr.com/568d2d5c1ccfe013274802d3cba985de/78e0441c054a55c7-b4/s500x750/238e1f8f75de41d18771e346867392cbdaceacf5.gifv">
-<table>
+  <img width="100" src="https://64.media.tumblr.com/f09316f52873939c656b7990224c2351/2dda9d9954507fdb-d3/s100x200/f7f1dadc5b2689cf471806923f9535f605ed4ace.pnj"> <img width="100" src="https://64.media.tumblr.com/bfedc000de5e628d212533e4f9d97d6a/2dda9d9954507fdb-2b/s100x200/b5b762ce272f9b0fd044dd5261013285e4986293.pnj"> <img width="100" src="https://64.media.tumblr.com/b3c803025efc8e99e938b0b6408e6c7f/2dda9d9954507fdb-13/s100x200/25ec8a4a80f1d7d52e78d3f24295b821e8db7191.pnj">
+  <table>
   <tr>
     <td> αᑯⱺ𝗋α ⱺυ 𝗃αᑯ𝖾⠀⠀ <img width="40" src="https://64.media.tumblr.com/2664b14e8252210fe6865c35c01371b4/e094189f673d85ee-c5/s75x75_c1/6c5746c952f2141ffc646814744715abd50c6ba0.gifv">
    ㅤ  1͟6͟
